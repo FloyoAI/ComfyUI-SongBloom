@@ -474,11 +474,9 @@ class SongBloomGenerate:
 
 # Node mappings for ComfyUI
 NODE_CLASS_MAPPINGS = {
-    "SongBloomModelLoader": SongBloomModelLoader,
     "SongBloomGenerate": SongBloomGenerate,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "SongBloomModelLoader": "SongBloom Model Loader",
     "SongBloomGenerate": "SongBloom Generate Audio",
 }
